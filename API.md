@@ -2,6 +2,7 @@
     - [Register (Post)](#register-post),
     - [Login (Post)](#login-post)
     - [VerifyCSRF (Get)](#verifycsrf-post)
+    - [Logout (Delete)](#logout-delete)
 
 ## 🔐 Authentication (Account)
 
@@ -84,5 +85,25 @@ Validates the CSRF key against in the database.
     __v: 0
     _id: "5fec6fe275cb8e49ac7ec289"
   }
+}
+```
+
+***
+### Logout _(Delete)_
+
+URL:
+``
+http://localhost:8000/account/logout
+``
+
+Deletes the CSRF key from the database.
+
+**Header params:**
+- **CSRF_Token** _(String)_ - CSRF Key
+
+**Return JSON:**
+```
+{
+  message: 'Successfully logout.'
 }
 ```
