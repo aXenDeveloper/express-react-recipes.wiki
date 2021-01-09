@@ -12,6 +12,8 @@ URL:
 http://localhost:8000/account/register
 ``
 
+Saves data user to the database.
+
 **Body params:**
 - **name** _(String)_ - Display name
 - **email** _(String)_ - Email address
@@ -32,6 +34,8 @@ URL:
 ``
 http://localhost:8000/account/login
 ``
+
+Creates CSRF key for the user.
 
 **Body params:**
 - **email** _(String)_ - Email address
@@ -61,6 +65,8 @@ URL:
 ``
 http://localhost:8000/account/verifyCSRF
 ``
+
+Validates the CSRF key against in the database.
 
 **Header params:**
 - **CSRF_Token** _(String)_ - CSRF Key
