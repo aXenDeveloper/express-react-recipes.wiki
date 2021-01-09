@@ -16,6 +16,14 @@ http://localhost:8000/account/register
 - **email** _(String)_ - Email address
 - **password** _(String)_ - Password
 
+**Return JSON:**
+```
+{
+  message: "Created account success!"
+  id_member: "5fec6fe275cb8e49ac7ec289"
+}
+```
+
 ***
 ### Login _(Post)_
 
@@ -31,7 +39,7 @@ http://localhost:8000/account/login
 **Return JSON:**
 ```
 {
-  message: 'Logged in!',
+  message: "Logged in!",
   member: {
     date: "2020-12-30T12:17:38.724Z"
     email: "admin@admin.pl"
@@ -41,6 +49,6 @@ http://localhost:8000/account/login
     __v: 0
     _id: "5fec6fe275cb8e49ac7ec289"
   },
-  CSRF_token: 'eyJhbGciOisIUzI1NiIsInR5cfI6IkpXVCJ9.eyJfaWQiOiI1ZmVjNmZlMjc1Y2I4ZTQ5YWM3ZWMyODkiLCJpsXQiOjE2MDk4NzA0MjZ9.DueYhqTIdG7ebUx7NoTsLnpVUWIRt9DvPPmAdbLHQY0'
+  CSRF_token: "eyJhbGciOisIUzI1NiIsInR5cfI6IkpXVCJ9.eyJfaWQiOiI1ZmVjNmZlMjc1Y2I4ZTQ5YWM3ZWMyODkiLCJpsXQiOjE2MDk4NzA0MjZ9.DueYhqTIdG7ebUx7NoTsLnpVUWIRt9DvPPmAdbLHQY0"
 }
 ```
