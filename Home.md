@@ -1,1 +1,1 @@
-Welcome to the express-react-recipes wiki!
+* [API](https://github.com/aXenDeveloper/express-react-recipes/wiki/API)
