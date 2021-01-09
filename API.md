@@ -3,6 +3,8 @@
     - [Login (Post)](#login-post)
     - [VerifyCSRF (Get)](#verifycsrf-post)
     - [Logout (Delete)](#logout-delete)
+- [🥧 Recipes](#-recipes)
+
 
 ## 🔐 Authentication (Account)
 
@@ -105,5 +107,33 @@ Deletes the CSRF key from the database.
 ```
 {
   message: 'Successfully logout.'
+}
+```
+
+## 🥧 Recipes
+### Add _(Post)_
+
+URL:
+``
+http://localhost:8000/recipes/add
+``
+
+Saves recipes in the database.
+
+**Header params:**
+- **CSRF_Token** _(String)_ - CSRF Key
+
+**Body params _(from-data)_:**
+- **title** _(String)_ - Title
+- **category** _(String)_ - Category
+- **description** _(String)_ - Description from CKEditor
+- **ingredients** _(String)_ - Ingredients list _(The script itself converts string to array)_
+- **productImage** _(File)_ - Graphics
+
+**Return JSON:**
+```
+{
+  message: "The recipe has been added!",
+  recipe_id: "5ff48639695df34368df9fde"
 }
 ```
