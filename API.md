@@ -5,6 +5,8 @@
   - [🔐 Logout (Delete)](#-logout-delete)
 - [Recipes](#recipes)
   - [➕ Add (Post)](#-add-post)
+  - [🖊 Edit (Patch)](#-edit-patch)
+  - [🗑 Delete (Delete)](#-delete-delete)
 
 
 ## Authentication (Account)
@@ -136,5 +138,61 @@ Saves recipes in the database.
 {
   message: "The recipe has been added!",
   recipe_id: "5ff48639695df34368df9fde"
+}
+```
+
+***
+### 🖊 Edit _(Patch)_
+
+URL:
+``
+http://localhost:8000/recipes/edit?id={id recipe}
+``
+
+Update recipes in the database.
+
+**Header params:**
+- **CSRF_Token** _(String)_ - CSRF Key
+
+**Body params _(from-data)_:**
+- **title** _(String)_ - Title
+- **category** _(String)_ - Category
+- **description** _(String)_ - Description from CKEditor
+- **ingredients** _(String)_ - Ingredients list _(The script itself converts string to array)_
+
+**Return JSON:**
+```
+{
+  message: 'Edit success!',
+  recipe:
+    category: "breakfast",
+    date: "2021-01-11T10:39:58.324Z",
+    description: "<p>test</p>",
+    image_url: "2021-01-11T10_48_15.834Z453456.jpg",
+    ingredients: "[{"id":"ingredient-kjsg0h11","text":"sdfsdf"}]",
+    member_id: "5fec6fe275cb8e49ac7ec289",
+    member_name: "aXen",
+    title: "test",
+    _id: "5ffc2ceff1910b2598b70582"
+}
+```
+
+***
+### 🗑 Delete _(Delete)_
+
+URL:
+``
+http://localhost:8000/recipes/delete?id={id recipe}
+``
+
+Delete recipes in the database.
+
+**Header params:**
+- **CSRF_Token** _(String)_ - CSRF Key
+
+**Return JSON:**
+```
+{
+  message: 'Successfully deleted!',
 }
 ```
