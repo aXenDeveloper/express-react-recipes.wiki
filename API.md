@@ -7,6 +7,9 @@
   - [➕ Add (Post)](#-add-post)
   - [🖊 Edit (Patch)](#-edit-patch)
   - [🗑 Delete (Delete)](#-delete-delete)
+  - [📕 Recipe Item (Get)](#-recipe-item-get)
+  - [📂 Recipe array (Get)](#-recipe-array-get)
+
 
 
 ## Authentication (Account)
@@ -164,7 +167,7 @@ Update recipes in the database.
 ```
 {
   message: 'Edit success!',
-  recipe:
+  recipe: {
     category: "breakfast",
     date: "2021-01-11T10:39:58.324Z",
     description: "<p>test</p>",
@@ -174,6 +177,7 @@ Update recipes in the database.
     member_name: "aXen",
     title: "test",
     _id: "5ffc2ceff1910b2598b70582"
+  }
 }
 ```
 
@@ -196,3 +200,41 @@ Delete recipes in the database.
   message: 'Successfully deleted!',
 }
 ```
+
+***
+### 📕 Recipe Item _(Get)_
+
+URL:
+``
+http://localhost:8000/recipes/item?id={id recipe}
+``
+
+Show item recipe by ID in the database.
+
+
+**Return JSON:**
+```
+{
+  recipe: {
+    category: "breakfast",
+    date: "2021-01-11T10:39:58.324Z",
+    description: "<p>test</p>",
+    image_url: "2021-01-11T10_48_15.834Z453456.jpg",
+    ingredients: "[{"id":"ingredient-kjsg0h11","text":"sdfsdf"}]",
+    member_id: "5fec6fe275cb8e49ac7ec289",
+    member_name: "aXen",
+    title: "test",
+    _id: "5ffc2ceff1910b2598b70582"
+  }
+}
+```
+
+***
+### 📂 Recipe array _(Get)_
+
+URL:
+``
+http://localhost:8000/recipes/
+``
+
+Show items array recipes in the database.
