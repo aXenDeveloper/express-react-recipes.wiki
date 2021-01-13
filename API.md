@@ -8,7 +8,7 @@
   - [🖊 Edit (Patch)](#-edit-patch)
   - [🗑 Delete (Delete)](#-delete-delete)
   - [📕 Recipe Item (Get)](#-recipe-item-get)
-  - [📂 Recipe array (Get)](#-recipe-array-get)
+  - [📂 Recipe Array (Get)](#-recipe-array-get)
 
 
 
@@ -230,7 +230,7 @@ Show item recipe by ID in the database.
 ```
 
 ***
-### 📂 Recipe array _(Get)_
+### 📂 Recipe Array _(Get)_
 
 URL:
 ``
