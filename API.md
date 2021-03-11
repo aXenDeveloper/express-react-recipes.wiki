@@ -1,21 +1,21 @@
 - [Authentication (Account)](#authentication-account)
-  - [🔑 Register (Post)](#-register-post),
-  - [🔓 Login (Post)](#-login-post)
-  - [🛂 VerifyCSRF (Get)](#-verifycsrf-post)
-  - [🔐 Logout (Delete)](#-logout-delete)
+  - [Register (Post) 🔑](#register-post-),
+  - [Login (Post) 🔓](#login-post-)
+  - [VerifyCSRF (Get) 🛂](#verifycsrf-post-)
+  - [Logout (Delete) 🔐](#logout-delete-)
 - [Recipes](#recipes)
-  - [➕ Add (Post)](#-add-post)
-  - [🖊 Edit (Patch)](#-edit-patch)
-  - [🗑 Delete (Delete)](#-delete-delete)
-  - [📕 Recipe Item (Get)](#-recipe-item-get)
-  - [📂 Recipe Array (Get)](#-recipe-array-get)
+  - [Add (Post) ➕](#add-post-)
+  - [Edit (Patch) 🖊](#edit-patch-)
+  - [Delete (Delete) 🗑](#delete-delete-)
+  - [Recipe Item (Get) 📕](#recipe-item-get-)
+  - [Recipe Array (Get) 📂](#recipe-array-get-)
   - [Upload file (Post) 💾](#upload-file-post-)
 
 
 
 ## Authentication (Account)
 
-### 🔑 Register _(Post)_
+### Register _(Post)_ 🔑
 
 URL:
 ``
@@ -38,7 +38,7 @@ Saves data user to the database.
 ```
 
 ***
-### 🔓 Login _(Post)_
+### Login _(Post)_ 🔓
 
 URL:
 ``
@@ -69,7 +69,7 @@ Creates CSRF key for the user.
 ```
 
 ***
-### 🛂 VerifyCSRF _(Post)_
+### VerifyCSRF _(Post)_ 🛂
 
 URL:
 ``
@@ -98,7 +98,7 @@ Validates the CSRF key against in the database.
 ```
 
 ***
-### 🔐 Logout _(Delete)_
+### Logout _(Delete)_ 🔐
 
 URL:
 ``
@@ -146,7 +146,7 @@ Saves recipes in the database.
 ```
 
 ***
-### 🖊 Edit _(Patch)_
+### Edit _(Patch)_ 🖊
 
 URL:
 ``
@@ -183,7 +183,7 @@ Update recipes in the database.
 ```
 
 ***
-### 🗑 Delete _(Delete)_
+### Delete _(Delete)_ 🗑
 
 URL:
 ``
@@ -203,7 +203,7 @@ Delete recipes in the database.
 ```
 
 ***
-### 📕 Recipe Item _(Get)_
+### Recipe Item _(Get)_ 📕
 
 URL:
 ``
@@ -231,7 +231,7 @@ Show item recipe by ID in the database.
 ```
 
 ***
-### 📂 Recipe Array _(Get)_
+### Recipe Array _(Get)_ 📂
 
 URL:
 ``
