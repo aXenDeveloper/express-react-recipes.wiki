@@ -9,6 +9,7 @@
   - [🗑 Delete (Delete)](#-delete-delete)
   - [📕 Recipe Item (Get)](#-recipe-item-get)
   - [📂 Recipe Array (Get)](#-recipe-array-get)
+  - [Upload file (Post) 💾](#upload-file-post-)
 
 
 
@@ -238,3 +239,12 @@ http://localhost:8000/recipes/
 ``
 
 Show items array recipes in the database.
+
+***
+### Upload file (Post) 💾
+URL:
+``
+http://localhost:8000/recipes/upload-image?csrf=${tokenCSRF}
+``
+
+Upload file by using CSRF key.
