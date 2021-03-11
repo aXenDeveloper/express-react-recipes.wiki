@@ -1,5 +1,5 @@
 - [Authentication (Account)](#authentication-account)
-  - [Register (Post) 🔑](#register-post-),
+  - [Register (Post) 🔑](#register-post-)
   - [Login (Post) 🔓](#login-post-)
   - [VerifyCSRF (Get) 🛂](#verifycsrf-post-)
   - [Logout (Delete) 🔐](#logout-delete-)
